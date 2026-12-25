@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" font-family="Georgia, serif" font-size="15">
+  <defs>
+    <marker id="seta" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#555"/>
+    </marker>
+  </defs>
+  <rect width="640" height="360" fill="#fffff8"/>
+  <!-- sol -->
+  <circle cx="560" cy="60" r="28" fill="#f2c14e"/>
+  <!-- nuvem -->
+  <g fill="#d9dee5">
+    <ellipse cx="300" cy="70" rx="70" ry="28"/>
+    <ellipse cx="255" cy="80" rx="45" ry="22"/>
+    <ellipse cx="350" cy="82" rx="45" ry="20"/>
+  </g>
+  <!-- montanha -->
+  <polygon points="40,300 150,150 260,300" fill="#9aa68a"/>
+  <!-- mar -->
+  <rect x="380" y="270" width="260" height="90" fill="#7fa7c9"/>
+  <!-- solo -->
+  <rect x="0" y="300" width="380" height="60" fill="#c9b79c"/>
+  <!-- rio -->
+  <path d="M200,300 Q300,290 380,285" stroke="#7fa7c9" stroke-width="8" fill="none"/>
+  <!-- setas -->
+  <path d="M500,260 C520,200 440,120 375,95" stroke="#555" stroke-width="2" fill="none" marker-end="url(#seta)"/>
+  <path d="M230,105 C200,140 170,150 160,175" stroke="#555" stroke-width="2" fill="none" marker-end="url(#seta)"/>
+  <path d="M260,290 C300,275 340,275 395,278" stroke="#555" stroke-width="2" fill="none" marker-end="url(#seta)"/>
+  <!-- rótulos -->
+  <g fill="#333">
+    <text x="470" y="180">evaporação</text>
+    <text x="270" y="35" text-anchor="middle">condensação</text>
+    <text x="60" y="135">precipitação</text>
+    <text x="250" y="335">escoamento</text>
+  </g>
+</svg>
